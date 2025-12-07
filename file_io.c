@@ -10,6 +10,7 @@
 #endif
 #include "file_io.h"
 
+// Create database directory if not exists
 void create_database_dir()
 {
 #ifdef _WIN32
@@ -28,6 +29,7 @@ void create_database_dir()
 #endif
 }
 
+// Trasnaction log
 void log_transaction(const char *operation, long account_number, double amount)
 {
     FILE *log_file = fopen("database/transaction.log", "a");

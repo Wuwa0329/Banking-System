@@ -49,6 +49,7 @@ void display_menu()
     printf("-----------------------\n");
 }
 
+// Menu option
 int handle_menu_choice(char *input)
 {
     if (strcmp(input, "1") == 0 || strcmp(input, "create") == 0)

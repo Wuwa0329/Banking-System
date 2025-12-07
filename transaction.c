@@ -321,6 +321,7 @@ void remittance()
              strcmp(recipient.account_type, "Saving") == 0)
     {
         fee = amount * 0.03; // 3% fee
+        // 100% + 3%(fee)
         total_deduction = amount + fee;
         printf("Transfer fee (3%%): RM %.2lf\n", fee);
     }

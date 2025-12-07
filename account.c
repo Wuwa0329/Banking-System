@@ -7,6 +7,7 @@
 #include "account.h"
 #include "file_io.h"
 
+// Save account data to file
 void save_account_to_file(BankAccount account)
 {
     char filename[50];
@@ -234,6 +235,7 @@ BankAccount load_account(long acc_number)
     return account;
 }
 
+// Update account balance
 void update_account_balance(long acc_number, double new_balance)
 {
     BankAccount account = load_account(acc_number);
@@ -247,6 +249,7 @@ void update_account_balance(long acc_number, double new_balance)
     save_account_to_file(account);
 }
 
+// Check if account exists
 int account_exists(long acc_number)
 {
     char filename[50];
@@ -285,6 +288,7 @@ int get_account_count()
     return count;
 }
 
+// List all accounts
 void list_all_accounts()
 {
     DIR *dir;
@@ -323,6 +327,7 @@ void list_all_accounts()
     }
 }
 
+// Validate ID number (8 digits)
 int validate_id_number(char *id)
 {
     if (strlen(id) == 0)
